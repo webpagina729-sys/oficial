@@ -347,6 +347,27 @@
     </div>
   </section>
 
+  <!-- 7 -->
+  <section class="feature">
+    <div class="feature-text">
+      <span class="num">07</span>
+      <h2 data-fit><span class="fl c-blue">Ganá más</span><span class="fl c-green">de más de una forma.</span></h2>
+      <p>Dos formas extra de sumar ingresos, además de tu tienda.</p>
+    </div>
+    <div class="grid3" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));max-width:660px;margin:18px auto 0">
+      <article class="card">
+        <h3>Programa de Afiliados</h3>
+        <p>Compartís tu enlace personal. Quien se registra con él queda bajo tu código, y cobrás el 5% de la ganancia de cada pedido pagado por tus afiliados.</p>
+        <a class="btn" style="margin-top:12px" href="afiliados.html">Ver programa de afiliados <span class="arrow" aria-hidden="true">→</span></a>
+      </article>
+      <article class="card">
+        <h3>Sociedades</h3>
+        <p>Revendedores de tu misma ciudad y categoría se juntan para sumar pedidos y alcanzar el mínimo mayorista. Uno paga el lote completo; cada uno conserva sus propias ganancias.</p>
+        <a class="btn btn-green" style="margin-top:12px" href="sociedad.html">Ver sociedades <span class="arrow" aria-hidden="true">→</span></a>
+      </article>
+    </div>
+  </section>
+
   <!-- Qué incluye -->
   <div class="section-head">
     <span class="kicker">Todo incluido</span>
@@ -421,6 +442,8 @@
   </div>
   <nav class="side-menu">
     <button class="side-btn" type="button" data-open="stepsMenu">Cómo empezar</button>
+    <a class="side-btn" href="afiliados.html">Programa de Afiliados</a>
+    <a class="side-btn" href="sociedad.html">Sociedades</a>
     <a class="side-btn" data-whatsapp href="#">Contacto</a>
     <a class="side-btn" href="#socialSection" data-close-side>Seguinos en redes</a>
   </nav>
@@ -548,7 +571,7 @@
         if (last) {
           var t = last.nodeValue.replace(/\s+$/, '');
           var i = t.lastIndexOf(' ');
-          if (i > 0) last.nodeValue = t.slice(0, i) + '\u00A0' + t.slice(i + 1);
+          if (i > 0) last.nodeValue = t.slice(0, i) + ' ' + t.slice(i + 1);
         }
         el.dataset.glued = '1';
       });
